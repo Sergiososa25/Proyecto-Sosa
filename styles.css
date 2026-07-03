@@ -1,0 +1,63 @@
+html {
+    font-size: 62.5%;
+}
+
+body {
+    font-family: 'Raleway', sans-serif;
+    font-size: 1.6rem;
+    line-height: 2;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+}
+
+h1 { font-size: 5rem; }
+h2, h3 { font-size: 4rem; }
+
+.color-muebles {
+    color: #037BC0;
+}
+
+.hero {
+    background-image: url('principal.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 25rem;
+}
+
+@media (min-width: 768px) {
+    .hero {
+        height: 55rem;
+    }
+}
+
+.fondo-azul {
+    background-color: #037BC0;
+    color: white;
+}
+
+button.btn-light {
+    background-color: #8cbc00;
+    color: white;
+    border: none;
+}
+
+button.btn-light:hover {
+    background-color: #7ab000;
+    color: white;
+}
+
+.img-transicion {
+    transition: transform 0.5s ease;
+}
+
+.img-transicion:hover {
+    transform: scale(1.2);
+}
+
+.collapsing {
+    transition: height 0.4s ease-in-out;
+}

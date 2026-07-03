@@ -1,16 +1,193 @@
-<!DOCTYPE html>
+<!D<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ecommerce - Inicio</title>
+    <title>Tienda Muebles</title>
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="bootstrap.min.css">
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header>
-        <h1>Chuki muebles</h1>
+
+    <header class="py-4">
+        <h1 class="text-center mb-4">Tienda <span class="color-muebles">Muebles</span></h1>
+        <nav class="navbar navbar-expand-md navbar-light bg-light">
+            <div class="container-fluid">
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <div class="navbar-nav w-100 justify-content-around">
+                        <a class="nav-link text-dark fw-bold" href="#">Inicio</a>
+                        <a class="nav-link text-dark fw-bold" href="#">Nosotros</a>
+                        <a class="nav-link text-dark fw-bold" href="#">Tienda</a>
+                        <a class="nav-link text-dark fw-bold" href="#">Blog</a>
+                        <a class="nav-link text-dark fw-bold" href="#">Galería</a>
+                        <a class="nav-link text-dark fw-bold" href="#">Contacto</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
     </header>
+
+    <main>
+        <div class="hero"></div>
+
+        <section class="productos container mt-5">
+    <h2 class="text-center mb-5">Nuestros Productos</h2>
+    
+    <div class="row">
+        <div class="col-12 col-md-6 mb-3">
+            <img src="producto1.jpg" alt="Dormitorio Individual Blanco" class="img-fluid w-100 h-100 object-fit-cover">
+        </div>
+        <div class="col-12 col-md-6 mb-3 fondo-azul d-flex flex-column justify-content-center p-5">
+            <h3>Recámara Nieve</h3>
+            <p>Dormitorio individual con un estilo blanco luminoso y limpio, perfecto para aportar paz y amplitud a tu espacio.</p>
+            <p class="fs-4 fw-bold">$9,500.00</p>
+            <button class="btn btn-light w-50 mt-3 fw-bold">Agregar al carrito</button>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-12 col-md-6 mb-3 d-flex flex-column">
+            <img src="producto2.jpg" alt="Sala con Silla Elegante y Lámpara" class="img-fluid w-100">
+            <div class="fondo-azul flex-grow-1 d-flex flex-column p-4 justify-content-between">
+                <div>
+                    <h3>Sala Elegance</h3>
+                    <p>Ambiente sofisticado de sala que destaca por una elegante silla de acento y iluminación cálida con lámpara de pie.</p>
+                    <p class="fs-5 fw-bold">$14,200.00</p>
+                </div>
+                <button class="btn btn-light w-50 mt-3 fw-bold">Agregar al carrito</button>
+            </div>
+        </div>
+        <div class="col-12 col-md-6 mb-3 d-flex flex-column">
+            <img src="producto3.jpg" alt="Dormitorio Minimalista Blanco" class="img-fluid w-100">
+            <div class="fondo-azul flex-grow-1 d-flex flex-column p-4 justify-content-between">
+                <div>
+                    <h3>Recámara Pure</h3>
+                    <p>Dormitorio minimalista en tonos blancos puros que apuesta por la simplicidad, las líneas rectas y el confort total.</p>
+                    <p class="fs-5 fw-bold">$11,800.00</p>
+                </div>
+                <button class="btn btn-light w-50 mt-3 fw-bold">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mt-4">
+        <div class="col-12 col-md-4 mb-3 d-flex flex-column">
+            <img src="producto4.jpg" alt="Sala Amplia Blanca con Cojines" class="img-fluid w-100">
+            <div class="fondo-azul flex-grow-1 d-flex flex-column p-4 justify-content-between">
+                <div>
+                    <h3>Sala Cloud</h3>
+                    <p>Espaciosa sala en color blanco equipada con confortables cojines decorativos para toda la familia.</p>
+                    <p class="fs-5 fw-bold">$18,500.00</p>
+                </div>
+                <button class="btn btn-light mt-3 fw-bold">Agregar al carrito</button>
+            </div>
+        </div>
+        <div class="col-12 col-md-4 mb-3 d-flex flex-column">
+            <img src="producto5.jpg" alt="Sala Gris Cemento con Mesa Pequeña" class="img-fluid w-100">
+            <div class="fondo-azul flex-grow-1 d-flex flex-column p-4 justify-content-between">
+                <div>
+                    <h3>Sala Industrial</h3>
+                    <p>Estilo moderno en tonos gris cemento oscuro, acompañada de una silla lateral y mesa de centro compacta.</p>
+                    <p class="fs-5 fw-bold">$16,000.00</p>
+                </div>
+                <button class="btn btn-light mt-3 fw-bold">Agregar al carrito</button>
+            </div>
+        </div>
+        <div class="col-12 col-md-4 mb-3 d-flex flex-column">
+            <img src="producto6.jpg" alt="Sala Tradicional Gris con Blanco" class="img-fluid w-100">
+            <div class="fondo-azul flex-grow-1 d-flex flex-column p-4 justify-content-between">
+                <div>
+                    <h3>Sala Clásica</h3>
+                    <p>Diseño tradicional y sencillo que equilibra a la perfección una paleta de colores gris suave y blanco.</p>
+                    <p class="fs-5 fw-bold">$13,500.00</p>
+                </div>
+                <button class="btn btn-light mt-3 fw-bold">Agregar al carrito</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section class="categorias container mt-5">
+            <h2 class="text-center mb-4">Categorías de Productos</h2>
+            <div class="row text-center">
+                <div class="col-md-4 mb-4">
+                    <div class="overflow-hidden">
+                        <a href="#" class="text-decoration-none text-dark"><img src="categoria1.jpg" alt="Oficina" class="img-fluid img-transicion"></a>
+                    </div>
+                    <a href="#" class="text-decoration-none text-dark"><p class="mt-3 fs-4">Oficina</p></a>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="overflow-hidden">
+                        <a href="#" class="text-decoration-none text-dark"><img src="categoria2.jpg" alt="Hogar" class="img-fluid img-transicion"></a>
+                    </div>
+                    <a href="#" class="text-decoration-none text-dark"><p class="mt-3 fs-4">Hogar</p></a>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="overflow-hidden">
+                        <a href="#" class="text-decoration-none text-dark"><img src="categoria3.jpg" alt="Cocina" class="img-fluid img-transicion"></a>
+                    </div>
+                    <a href="#" class="text-decoration-none text-dark"><p class="mt-3 fs-4">Cocina</p></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="mt-5 bg-light py-5">
+        <div class="container-xl">
+            <div class="row text-center">
+                <div class="col-12 col-md-4 mb-4">
+                    <h3>Categorías</h3>
+                    <nav>
+                        <ul class="list-unstyled d-flex flex-column gap-2">
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Cocina</a></li>
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Oficina</a></li>
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Jardín</a></li>
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Cochera</a></li>
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Dormitorios</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="col-12 col-md-4 mb-4">
+                    <h3>Sobre nosotros</h3>
+                    <nav>
+                        <ul class="list-unstyled d-flex flex-column gap-2">
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Nuestra historia</a></li>
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Misión, visión y valores</a></li>
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Carrera</a></li>
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Políticas de privacidad</a></li>
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Términos del servicio</a></li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <div class="col-12 col-md-4 mb-4">
+                    <h3>Soporte</h3>
+                    <nav>
+                        <ul class="list-unstyled d-flex flex-column gap-2">
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Preguntas frecuentes</a></li>
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Ayuda en línea</a></li>
+                            <li><a href="#" class="text-decoration-none text-dark fw-bold">Confianza y seguridad</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-12 text-center">
+                    <p class="text-muted fs-5">Todos los derechos reservados. TiendaMuebles</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="bootstrap.bundle.min.js"></script>
 </body>
 </html>
